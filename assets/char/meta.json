@@ -1,0 +1,761 @@
+{
+  "Casual2_Male": {
+    "names": [
+      "CharacterArmature|Idle",
+      "CharacterArmature|SitDown",
+      "CharacterArmature|Walk_Carry",
+      "CharacterArmature|Walk",
+      "CharacterArmature|Punch",
+      "CharacterArmature|StandUp",
+      "CharacterArmature|Shoot_OneHanded",
+      "CharacterArmature|PickUp",
+      "CharacterArmature|RecieveHit",
+      "CharacterArmature|Defeat",
+      "CharacterArmature|Victory"
+    ],
+    "height": 316.9443292384081,
+    "scale": 0.0053637179882188276,
+    "bytes": 1017400,
+    "mats": [
+      {
+        "name": "Skin",
+        "from": "MeshPhongMaterial",
+        "kd": "#030303"
+      },
+      {
+        "name": "Shirt",
+        "from": "MeshPhongMaterial",
+        "kd": "#1d192f"
+      },
+      {
+        "name": "Pants",
+        "from": "MeshPhongMaterial",
+        "kd": "#060711"
+      },
+      {
+        "name": "Belt",
+        "from": "MeshPhongMaterial",
+        "kd": "#110a06"
+      },
+      {
+        "name": "Face",
+        "from": "MeshPhongMaterial",
+        "kd": "#fffff0"
+      },
+      {
+        "name": "Hair",
+        "from": "MeshPhongMaterial",
+        "kd": "#422e0e"
+      }
+    ],
+    "bones": [
+      "CharacterArmature",
+      "Bone",
+      "Body",
+      "Hips",
+      "Abdomen",
+      "Torso",
+      "Neck",
+      "Head",
+      "Head_end",
+      "ShoulderR",
+      "UpperArmR",
+      "LowerArmR",
+      "FistR",
+      "FistR_end",
+      "ShoulderL",
+      "UpperArmL",
+      "LowerArmL",
+      "FistL",
+      "FistL_end",
+      "UpperLegL",
+      "LowerLegL",
+      "LowerLegL_end",
+      "UpperLegR",
+      "LowerLegR",
+      "LowerLegR_end",
+      "PoleTargetR",
+      "PoleTargetR_end",
+      "FootR",
+      "FootR_end",
+      "FootL",
+      "FootL_end",
+      "PoleTargetL",
+      "PoleTargetL_end"
+    ]
+  },
+  "Casual3_Male": {
+    "names": [
+      "CharacterArmature|Idle",
+      "CharacterArmature|SitDown",
+      "CharacterArmature|Walk_Carry",
+      "CharacterArmature|Walk",
+      "CharacterArmature|Punch",
+      "CharacterArmature|StandUp",
+      "CharacterArmature|Shoot_OneHanded",
+      "CharacterArmature|PickUp",
+      "CharacterArmature|RecieveHit",
+      "CharacterArmature|Defeat",
+      "CharacterArmature|Victory"
+    ],
+    "height": 317.1473113182537,
+    "scale": 0.005360285076779571,
+    "bytes": 1272120
+  },
+  "Casual_Bald": {
+    "names": [
+      "CharacterArmature|Victory",
+      "CharacterArmature|SitDown",
+      "CharacterArmature|Shoot_OneHanded",
+      "CharacterArmature|PickUp",
+      "CharacterArmature|RecieveHit",
+      "CharacterArmature|Idle",
+      "CharacterArmature|Defeat",
+      "CharacterArmature|Walk",
+      "CharacterArmature|Walk_Carry",
+      "CharacterArmature|StandUp",
+      "CharacterArmature|Punch"
+    ],
+    "height": 309.99410118097904,
+    "scale": 0.005483975319283625,
+    "bytes": 882068,
+    "mats": [
+      {
+        "name": "Skin",
+        "from": "MeshPhongMaterial",
+        "kd": "#030303"
+      },
+      {
+        "name": "Shirt",
+        "from": "MeshPhongMaterial",
+        "kd": "#2f0c28"
+      },
+      {
+        "name": "Pants",
+        "from": "MeshPhongMaterial",
+        "kd": "#110d09"
+      },
+      {
+        "name": "Belt",
+        "from": "MeshPhongMaterial",
+        "kd": "#110a06"
+      },
+      {
+        "name": "Face",
+        "from": "MeshPhongMaterial",
+        "kd": "#fffff0"
+      },
+      {
+        "name": "Hair",
+        "from": "MeshPhongMaterial",
+        "kd": "#1b0c06"
+      }
+    ],
+    "bones": [
+      "CharacterArmature",
+      "Bone",
+      "PoleTargetR",
+      "PoleTargetR_end",
+      "FootR",
+      "FootR_end",
+      "Body",
+      "UpperLegR",
+      "LowerLegR",
+      "LowerLegR_end",
+      "Hips",
+      "Abdomen",
+      "Torso",
+      "ShoulderL",
+      "UpperArmL",
+      "LowerArmL",
+      "FistL",
+      "FistL_end",
+      "ShoulderR",
+      "UpperArmR",
+      "LowerArmR",
+      "FistR",
+      "FistR_end",
+      "Neck",
+      "Head",
+      "Head_end",
+      "UpperLegL",
+      "LowerLegL",
+      "LowerLegL_end",
+      "PoleTargetL",
+      "PoleTargetL_end",
+      "FootL",
+      "FootL_end"
+    ]
+  },
+  "Worker_Male": {
+    "names": [
+      "CharacterArmature|Victory",
+      "CharacterArmature|SitDown",
+      "CharacterArmature|Shoot_OneHanded",
+      "CharacterArmature|PickUp",
+      "CharacterArmature|RecieveHit",
+      "CharacterArmature|Idle",
+      "CharacterArmature|Defeat",
+      "CharacterArmature|Walk",
+      "CharacterArmature|Walk_Carry",
+      "CharacterArmature|StandUp",
+      "CharacterArmature|Punch"
+    ],
+    "height": 328.65551973425426,
+    "scale": 0.005172589224652589,
+    "bytes": 921612
+  },
+  "Casual_Female": {
+    "names": [
+      "CharacterArmature|Victory",
+      "CharacterArmature|SitDown",
+      "CharacterArmature|Shoot_OneHanded",
+      "CharacterArmature|PickUp",
+      "CharacterArmature|RecieveHit",
+      "CharacterArmature|Idle",
+      "CharacterArmature|Defeat",
+      "CharacterArmature|Walk",
+      "CharacterArmature|Walk_Carry",
+      "CharacterArmature|StandUp",
+      "CharacterArmature|Punch"
+    ],
+    "height": 317.2403298963775,
+    "scale": 0.005358713378451231,
+    "bytes": 1528492,
+    "mats": [
+      {
+        "name": "Skin",
+        "from": "MeshPhongMaterial",
+        "kd": "#030303"
+      },
+      {
+        "name": "Shirt",
+        "from": "MeshPhongMaterial",
+        "kd": "#111b2f"
+      },
+      {
+        "name": "Pants",
+        "from": "MeshPhongMaterial",
+        "kd": "#110d09"
+      },
+      {
+        "name": "Belt",
+        "from": "MeshPhongMaterial",
+        "kd": "#110a06"
+      },
+      {
+        "name": "Face",
+        "from": "MeshPhongMaterial",
+        "kd": "#fffff0"
+      },
+      {
+        "name": "Hair",
+        "from": "MeshPhongMaterial",
+        "kd": "#1b0c06"
+      }
+    ],
+    "bones": [
+      "CharacterArmature",
+      "Bone",
+      "PoleTargetR",
+      "PoleTargetR_end",
+      "FootR",
+      "FootR_end",
+      "Body",
+      "UpperLegR",
+      "LowerLegR",
+      "LowerLegR_end",
+      "Hips",
+      "Abdomen",
+      "Torso",
+      "ShoulderL",
+      "UpperArmL",
+      "LowerArmL",
+      "FistL",
+      "FistL_end",
+      "ShoulderR",
+      "UpperArmR",
+      "LowerArmR",
+      "FistR",
+      "FistR_end",
+      "Neck",
+      "Head",
+      "Head_end",
+      "UpperLegL",
+      "LowerLegL",
+      "LowerLegL_end",
+      "PoleTargetL",
+      "PoleTargetL_end",
+      "FootL",
+      "FootL_end"
+    ]
+  },
+  "Casual2_Female": {
+    "names": [
+      "CharacterArmature|Idle",
+      "CharacterArmature|SitDown",
+      "CharacterArmature|Walk_Carry",
+      "CharacterArmature|Walk",
+      "CharacterArmature|Punch",
+      "CharacterArmature|StandUp",
+      "CharacterArmature|Shoot_OneHanded",
+      "CharacterArmature|PickUp",
+      "CharacterArmature|RecieveHit",
+      "CharacterArmature|Defeat",
+      "CharacterArmature|Victory"
+    ],
+    "height": 316.84054967715446,
+    "scale": 0.005365474847623575,
+    "bytes": 1549524
+  },
+  "Casual3_Female": {
+    "names": [
+      "CharacterArmature|Idle",
+      "CharacterArmature|SitDown",
+      "CharacterArmature|Walk_Carry",
+      "CharacterArmature|Walk",
+      "CharacterArmature|Punch",
+      "CharacterArmature|StandUp",
+      "CharacterArmature|Shoot_OneHanded",
+      "CharacterArmature|PickUp",
+      "CharacterArmature|RecieveHit",
+      "CharacterArmature|Defeat",
+      "CharacterArmature|Victory"
+    ],
+    "height": 317.1366037033753,
+    "scale": 0.005360466058311095,
+    "bytes": 1799776,
+    "mats": [
+      {
+        "name": "Skin",
+        "from": "MeshPhongMaterial",
+        "kd": "#030303"
+      },
+      {
+        "name": "Shirt",
+        "from": "MeshPhongMaterial",
+        "kd": "#2f2e2b"
+      },
+      {
+        "name": "Pants",
+        "from": "MeshPhongMaterial",
+        "kd": "#121407"
+      },
+      {
+        "name": "Belt",
+        "from": "MeshPhongMaterial",
+        "kd": "#110a06"
+      },
+      {
+        "name": "Face",
+        "from": "MeshPhongMaterial",
+        "kd": "#fffff0"
+      },
+      {
+        "name": "Hair",
+        "from": "MeshPhongMaterial",
+        "kd": "#110e0b"
+      }
+    ],
+    "bones": [
+      "CharacterArmature",
+      "Bone",
+      "Body",
+      "Hips",
+      "Abdomen",
+      "Torso",
+      "Neck",
+      "Head",
+      "Head_end",
+      "ShoulderR",
+      "UpperArmR",
+      "LowerArmR",
+      "FistR",
+      "FistR_end",
+      "ShoulderL",
+      "UpperArmL",
+      "LowerArmL",
+      "FistL",
+      "FistL_end",
+      "UpperLegL",
+      "LowerLegL",
+      "LowerLegL_end",
+      "UpperLegR",
+      "LowerLegR",
+      "LowerLegR_end",
+      "PoleTargetR",
+      "PoleTargetR_end",
+      "FootR",
+      "FootR_end",
+      "FootL",
+      "FootL_end",
+      "PoleTargetL",
+      "PoleTargetL_end"
+    ]
+  },
+  "OldClassy_Female": {
+    "names": [
+      "CharacterArmature|Victory",
+      "CharacterArmature|SitDown",
+      "CharacterArmature|Shoot_OneHanded",
+      "CharacterArmature|PickUp",
+      "CharacterArmature|RecieveHit",
+      "CharacterArmature|Idle",
+      "CharacterArmature|Defeat",
+      "CharacterArmature|Walk",
+      "CharacterArmature|Walk_Carry",
+      "CharacterArmature|StandUp",
+      "CharacterArmature|Punch"
+    ],
+    "height": 372.262367600858,
+    "scale": 0.004566671648697916,
+    "bytes": 1589220,
+    "mats": [
+      {
+        "name": "Skin",
+        "from": "MeshPhongMaterial",
+        "kd": "#030303"
+      },
+      {
+        "name": "Pants",
+        "from": "MeshPhongMaterial",
+        "kd": "#35341d"
+      },
+      {
+        "name": "Shirt",
+        "from": "MeshPhongMaterial",
+        "kd": "#a3a3a3"
+      },
+      {
+        "name": "Detail",
+        "from": "MeshPhongMaterial",
+        "kd": "#461b09"
+      },
+      {
+        "name": "Belt",
+        "from": "MeshPhongMaterial",
+        "kd": "#150903"
+      },
+      {
+        "name": "Face",
+        "from": "MeshPhongMaterial",
+        "kd": "#fffff0"
+      },
+      {
+        "name": "Hat",
+        "from": "MeshPhongMaterial",
+        "kd": "#020201"
+      },
+      {
+        "name": "Hair",
+        "from": "MeshPhongMaterial",
+        "kd": "#555555"
+      }
+    ],
+    "bones": [
+      "CharacterArmature",
+      "Bone",
+      "PoleTargetR",
+      "PoleTargetR_end",
+      "FootR",
+      "FootR_end",
+      "Body",
+      "UpperLegR",
+      "LowerLegR",
+      "LowerLegR_end",
+      "Hips",
+      "Abdomen",
+      "Torso",
+      "ShoulderL",
+      "UpperArmL",
+      "LowerArmL",
+      "FistL",
+      "FistL_end",
+      "ShoulderR",
+      "UpperArmR",
+      "LowerArmR",
+      "FistR",
+      "FistR_end",
+      "Neck",
+      "Head",
+      "Head_end",
+      "UpperLegL",
+      "LowerLegL",
+      "LowerLegL_end",
+      "PoleTargetL",
+      "PoleTargetL_end",
+      "FootL",
+      "FootL_end"
+    ]
+  },
+  "Casual_Male": {
+    "names": [
+      "CharacterArmature|Victory",
+      "CharacterArmature|SitDown",
+      "CharacterArmature|Shoot_OneHanded",
+      "CharacterArmature|PickUp",
+      "CharacterArmature|RecieveHit",
+      "CharacterArmature|Idle",
+      "CharacterArmature|Defeat",
+      "CharacterArmature|Walk",
+      "CharacterArmature|Walk_Carry",
+      "CharacterArmature|StandUp",
+      "CharacterArmature|Punch"
+    ],
+    "height": 328.6807879158144,
+    "scale": 0.005172191568542254,
+    "bytes": 1510856,
+    "mats": [
+      {
+        "name": "Skin",
+        "from": "MeshPhongMaterial",
+        "kd": "#030303"
+      },
+      {
+        "name": "Shirt",
+        "from": "MeshPhongMaterial",
+        "kd": "#111b2f"
+      },
+      {
+        "name": "Pants",
+        "from": "MeshPhongMaterial",
+        "kd": "#110d09"
+      },
+      {
+        "name": "Belt",
+        "from": "MeshPhongMaterial",
+        "kd": "#110a06"
+      },
+      {
+        "name": "Face",
+        "from": "MeshPhongMaterial",
+        "kd": "#fffff0"
+      },
+      {
+        "name": "Hair",
+        "from": "MeshPhongMaterial",
+        "kd": "#1b0c06"
+      }
+    ],
+    "bones": [
+      "CharacterArmature",
+      "Bone",
+      "PoleTargetR",
+      "PoleTargetR_end",
+      "FootR",
+      "FootR_end",
+      "Body",
+      "UpperLegR",
+      "LowerLegR",
+      "LowerLegR_end",
+      "Hips",
+      "Abdomen",
+      "Torso",
+      "ShoulderL",
+      "UpperArmL",
+      "LowerArmL",
+      "FistL",
+      "FistL_end",
+      "ShoulderR",
+      "UpperArmR",
+      "LowerArmR",
+      "FistR",
+      "FistR_end",
+      "Neck",
+      "Head",
+      "Head_end",
+      "UpperLegL",
+      "LowerLegL",
+      "LowerLegL_end",
+      "PoleTargetL",
+      "PoleTargetL_end",
+      "FootL",
+      "FootL_end"
+    ]
+  },
+  "Chef_Male": {
+    "names": [
+      "CharacterArmature|Victory",
+      "CharacterArmature|SitDown",
+      "CharacterArmature|Shoot_OneHanded",
+      "CharacterArmature|PickUp",
+      "CharacterArmature|RecieveHit",
+      "CharacterArmature|Idle",
+      "CharacterArmature|Defeat",
+      "CharacterArmature|Walk",
+      "CharacterArmature|Walk_Carry",
+      "CharacterArmature|StandUp",
+      "CharacterArmature|Punch"
+    ],
+    "height": 316.4144181164075,
+    "scale": 0.005372700808389134,
+    "bytes": 1345464,
+    "mats": [
+      {
+        "name": "Skin",
+        "from": "MeshPhongMaterial",
+        "kd": "#030303"
+      },
+      {
+        "name": "Clothes",
+        "from": "MeshPhongMaterial",
+        "kd": "#8f8f8f"
+      },
+      {
+        "name": "Band",
+        "from": "MeshPhongMaterial",
+        "kd": "#3b0905"
+      },
+      {
+        "name": "DarkClothes",
+        "from": "MeshPhongMaterial",
+        "kd": "#555555"
+      },
+      {
+        "name": "Face",
+        "from": "MeshPhongMaterial",
+        "kd": "#fffff0"
+      },
+      {
+        "name": "Pants",
+        "from": "MeshPhongMaterial",
+        "kd": "#35341d"
+      },
+      {
+        "name": "Shirt",
+        "from": "MeshPhongMaterial",
+        "kd": "#a3a3a3"
+      },
+      {
+        "name": "Hair",
+        "from": "MeshPhongMaterial",
+        "kd": "#555555"
+      }
+    ],
+    "bones": [
+      "CharacterArmature",
+      "Bone",
+      "PoleTargetR",
+      "PoleTargetR_end",
+      "FootR",
+      "FootR_end",
+      "Body",
+      "UpperLegR",
+      "LowerLegR",
+      "LowerLegR_end",
+      "Hips",
+      "Abdomen",
+      "Torso",
+      "ShoulderL",
+      "UpperArmL",
+      "LowerArmL",
+      "FistL",
+      "FistL_end",
+      "ShoulderR",
+      "UpperArmR",
+      "LowerArmR",
+      "FistR",
+      "FistR_end",
+      "Neck",
+      "Head",
+      "Head_end",
+      "UpperLegL",
+      "LowerLegL",
+      "LowerLegL_end",
+      "PoleTargetL",
+      "PoleTargetL_end",
+      "FootL",
+      "FootL_end"
+    ]
+  },
+  "Suit_Male": {
+    "names": [
+      "CharacterArmature|Victory",
+      "CharacterArmature|SitDown",
+      "CharacterArmature|Shoot_OneHanded",
+      "CharacterArmature|PickUp",
+      "CharacterArmature|RecieveHit",
+      "CharacterArmature|Idle",
+      "CharacterArmature|Defeat",
+      "CharacterArmature|Walk",
+      "CharacterArmature|Walk_Carry",
+      "CharacterArmature|StandUp",
+      "CharacterArmature|Punch"
+    ],
+    "height": 328.83257963608895,
+    "scale": 0.00516980404399512,
+    "bytes": 1518452,
+    "mats": [
+      {
+        "name": "Skin",
+        "from": "MeshPhongMaterial",
+        "kd": "#030303"
+      },
+      {
+        "name": "Black",
+        "from": "MeshPhongMaterial",
+        "kd": "#010101"
+      },
+      {
+        "name": "Belt",
+        "from": "MeshPhongMaterial",
+        "kd": "#020205"
+      },
+      {
+        "name": "Shirt",
+        "from": "MeshPhongMaterial",
+        "kd": "#9d9d9d"
+      },
+      {
+        "name": "Details",
+        "from": "MeshPhongMaterial",
+        "kd": "#101010"
+      },
+      {
+        "name": "Face",
+        "from": "MeshPhongMaterial",
+        "kd": "#fffff0"
+      },
+      {
+        "name": "Hair",
+        "from": "MeshPhongMaterial",
+        "kd": "#41270d"
+      }
+    ],
+    "bones": [
+      "CharacterArmature",
+      "Bone",
+      "PoleTargetR",
+      "PoleTargetR_end",
+      "FootR",
+      "FootR_end",
+      "Body",
+      "UpperLegR",
+      "LowerLegR",
+      "LowerLegR_end",
+      "Hips",
+      "Abdomen",
+      "Torso",
+      "ShoulderL",
+      "UpperArmL",
+      "LowerArmL",
+      "FistL",
+      "FistL_end",
+      "ShoulderR",
+      "UpperArmR",
+      "LowerArmR",
+      "FistR",
+      "FistR_end",
+      "Neck",
+      "Head",
+      "Head_end",
+      "UpperLegL",
+      "LowerLegL",
+      "LowerLegL_end",
+      "PoleTargetL",
+      "PoleTargetL_end",
+      "FootL",
+      "FootL_end"
+    ]
+  }
+}

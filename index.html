@@ -201,10 +201,22 @@ body.touch.cine::before, body.touch.cine::after { height: 5vh; }
   body.touch #title button { padding: 6px 30px; margin: 4px; }
 }
 
+
+#loading { background: radial-gradient(ellipse at center, #1a1014, #070509 70%); z-index: 30; gap: 18px; }
+#loading .brand { font-family: "Noto Serif CJK JP", serif; letter-spacing: .45em; font-size: 22px; text-shadow: 0 0 16px var(--neon); }
+#load-bar-wrap { width: min(420px, 70vw); height: 6px; background: #22181c; overflow: hidden; }
+#load-bar { height: 100%; width: 0; background: linear-gradient(90deg, #ff2d75, #ffb000); transition: width .15s linear; }
+#load-msg { font-size: 12px; letter-spacing: .18em; opacity: .7; }
 </style>
 </head>
 <body>
 <canvas id="c"></canvas>
+<div id="loading" class="overlay">
+  <div class="brand">紅灯の拳</div>
+  <div id="load-bar-wrap"><div id="load-bar"></div></div>
+  <div id="load-msg">読み込み中…</div>
+</div>
+
 <div id="labels"></div>
 <div id="fx"></div>
 <div id="hud" class="hidden">
@@ -277,6 +289,6 @@ body.touch.cine::before, body.touch.cine::after { height: 5vh; }
 <div id="gameover" class="overlay hidden"><h2>敗北</h2><p>迅は力尽きた……</p><button id="btn-retry">リトライ（この喧嘩から）</button><button id="btn-title">タイトルへ</button><div class="hint">Enter でリトライ</div></div>
 <div id="pause" class="overlay hidden"><div class="panel" style="text-align:center"><h2>ポーズ</h2><p class="kb-only">Esc / P で再開</p><button id="btn-resume">再開</button><br><button id="btn-quality">画質：高</button><br><button id="btn-pause-title">タイトルへ</button></div></div>
 <div id="ending" class="overlay hidden"><h2>第一章　完</h2><p>― 紅灯町夜話 ―<br><br>雨上がりの紅灯町。屋台の湯気が、今夜もまた立ちのぼる。<br>このまま街を歩き、残ったサブストーリーを遊ぶこともできます。</p><button id="btn-ending">街に戻る</button><button id="btn-ending-title">タイトルへ</button></div>
-<script src="game.js?v=20261205a"></script>
+<script src="game.js?v=20261205b"></script>
 </body>
 </html>
